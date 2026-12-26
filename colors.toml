@@ -1,0 +1,58 @@
+# Neon Samurai · sage paper, black ink and raspberry
+mode = "light"
+
+# Surfaces and selection
+background = "#D5DAB7"
+dark_background = "#CFD5B3"
+darker_background = "#B5B99C"
+lighter_background = "#D9DEBE"
+selection = "#B5B99C"
+selection_foreground = "#010101"
+
+# Text and accents
+foreground = "#010101"
+dark_foreground = "#414141"
+light_foreground = "#272727"
+bright_foreground = "#010101"
+muted = "#525849"
+accent = "#A72354"
+
+# Terminal roles and secondary tones
+red = "#A92D49"
+green = "#565C00"
+yellow = "#7A5600"
+blue = "#A72354"
+magenta = "#8F1248"
+cyan = "#1C1B00"
+orange = "#864052"
+brown = "#6E2E3D"
+
+# Bright roles · OKLab lightness -0.065 (darker reads stronger on paper), cyan stays warm olive
+bright_red = "#931338"
+bright_green = "#444900"
+bright_yellow = "#634500"
+bright_blue = "#910042"
+bright_magenta = "#750038"
+bright_cyan = "#39390F"
+
+# ANSI 00–15 · keep in sync with the named roles above
+color00 = "#D5DAB7"
+color01 = "#A92D49"
+color02 = "#565C00"
+color03 = "#7A5600"
+color04 = "#A72354"
+color05 = "#8F1248"
+color06 = "#1C1B00"
+color07 = "#010101"
+color08 = "#525849"
+color09 = "#931338"
+color10 = "#444900"
+color11 = "#634500"
+color12 = "#910042"
+color13 = "#750038"
+color14 = "#39390F"
+color15 = "#010101"
+
+# Window borders for the standard install; keep in sync with hyprland.lua and shell.toml.
+hyprland_active_border = "rgb(D22966)"
+hyprland_inactive_border = "rgb(B5B99C)"
